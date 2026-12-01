@@ -1,0 +1,16 @@
+creator_did = ivo://local/spherex_rgb
+obs_title = SPHEREx all-sky RGB (3.30 / 1.60 / 0.75 um)
+obs_description = RGB composite from SPHEREx DR1 all-sky cube layers near 3.3 (R), 1.6 (G), and 0.75 (B) microns
+hips_version = 1.4
+hips_frame = equatorial
+hips_order = 1
+hips_order_min = 0
+hips_tile_width = 512
+hips_tile_format = png
+dataproduct_type = image
+dataproduct_subtype = color
+hips_status = public master clonableOnce
+hips_release_date = 2026-11-15T00:00Z
+hips_initial_ra = 266.4
+hips_initial_dec = -28.94
+hips_initial_fov = 60
